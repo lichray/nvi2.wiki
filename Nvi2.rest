@@ -1,0 +1,9 @@
+Nvi2 is a multibyte fork of the nvi editor. Nvi2 aims to become the next generation POSIX-compatible vi implementation.
+
+Nvi2 is under active development, and is not stable enough to present in a base system. If you are interested, and you are a BSD user (yea, GNU guys, I know you don't care), you can try to patch one of the following patches to you base system code tree:
+
+FreeBSD-current: https://github.com/downloads/lichray/nvi2/nvi2-freebsd-2011-07-16.diff.gz
+
+  Compiles it with ``make WITH_ICONV=1`` under usr.bin/vi
+
+  FreeBSD-stable users can spam me for a ``usr.bin/vi/Makefile`` which uses the libiconv in ports.
