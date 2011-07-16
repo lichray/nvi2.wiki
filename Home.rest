@@ -7,3 +7,5 @@ FreeBSD-current: https://github.com/downloads/lichray/nvi2/nvi2-freebsd-2011-07-
   Compiles it with ``make WITH_ICONV=1`` under usr.bin/vi
 
   FreeBSD-stable users can spam me for a ``usr.bin/vi/Makefile`` which uses the libiconv in ports.
+
+If you find any problem, any unsuitable/POSIX-incompatible behavior in nvi2, please creates an issue here. As Keith said, "This software is several years old and is the product of many folks' work". Your efforts makes nvi2.
