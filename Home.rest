@@ -4,8 +4,10 @@ Nvi2 is under active development, and is not stable enough to present in a base 
 
 FreeBSD-current: https://github.com/downloads/lichray/nvi2/nvi2-freebsd-2011-07-16.diff.gz
 
-  Compiles it with ``make WITH_ICONV=1`` under usr.bin/vi
-
+  Compile it with ``make WITH_ICONV=1`` under usr.bin/vi
+  
   FreeBSD-stable users can spam me for a ``usr.bin/vi/Makefile`` which uses the libiconv in ports.
+
+Before run ``./nvi``, you need to make sure your locale is supported by your xterm. For example, ``setenv LC_CTYPE zh_CN.UTF-8`` for Chinese. If your file encoding or input method encoding are not supported by xterm/libncursesw, you can choose a supported encoding, like zh_CN.eucCN and ``:set fileencoding=XXX`` and ``:set inputencoding=XXX`` in the nvi editor.
 
 If you find any problem, any unsuitable/POSIX-incompatible behavior in nvi2, please creates an issue here. As Keith said, "This software is several years old and is the product of many folks' work". Your efforts makes nvi2.
