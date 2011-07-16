@@ -12,5 +12,5 @@ Before running ``./nvi``, you need to make sure your locale is supported by your
 
 If you find any problem, any unsuitable/POSIX-incompatible behavior in nvi2, please creates an issue here. As Keith said, "This software is several years old and is the product of many folks' work". Your efforts makes nvi2.
 
-:Authors: Zhihao Yuan
+:Author: Zhihao Yuan
 :Email: lichray@gmail.com
