@@ -14,3 +14,9 @@ Dropped from nvi-1.79 (Keith Bostic)
 - Perl and Tcl interpreter supports;
 - The whole Perl/Tcl/Tk scripting framework;
 - A third-party gtags support.
+
+New
+----
+
+- File encoding detection (based on file(1));
+- UTF-16 support.
