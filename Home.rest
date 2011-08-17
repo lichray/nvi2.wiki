@@ -2,7 +2,7 @@ Nvi2 is a multibyte fork of the BSD-licensed nvi editor.
 
 Nvi2 is under active development, and is not stable enough to present in the FreeBSD base system. If you are interested, you can try to apply the following patch to your base system code tree:
 
-FreeBSD-current: https://github.com/downloads/lichray/nvi2/nvi2-freebsd-2011-08-147.diff.gz
+FreeBSD-current: https://github.com/downloads/lichray/nvi2/nvi2-freebsd-2011-08-17.diff.gz
 
   Compile it with ``make WITH_ICONV=1`` under usr.bin/vi
   
