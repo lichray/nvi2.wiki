@@ -3,7 +3,6 @@ Nvi2 is a multibyte fork of the BSD-licensed nvi editor.
 Nvi2 is under active development, and is not stable enough to present in the FreeBSD base system. If you are interested, you can try to apply the following patch to your base system code tree:
 
 FreeBSD-current: http://students.cs.niu.edu/~z1565938/distfiles/nvi2-freebsd-2011-12-07.diff.gz
-
   ** This patch does no remove usr.bin/vi/port.h; remove it by hand please.
 
   Compile it with ``make WITH_ICONV=1`` under usr.bin/vi
