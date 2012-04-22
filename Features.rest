@@ -1,6 +1,19 @@
 Features
 ========
 
+New
+----
+
+- Support arbitrary file name. (2.1.0)
+- Internal sendmail function. (2.1.0)
+- Enhanced usability on BSDs; no useability on others. (2.0.3+)
+- Configurable wide ``matchchars``. (2.0.3+)
+- Multibyte message. (2.0.3)
+- Unicode escape sequence. (2.0.3)
+- Wide-char-aware behaviors. (2.0.2)
+- File encoding detection. (2.0.1)
+- UTF-16 support. (2.0.1)
+
 Gained from nvi-1.81.6 (Sven Verdoolaege)
 ---------------------------------------
 
@@ -14,9 +27,4 @@ Dropped from nvi-1.79 (Keith Bostic)
 - Perl and Tcl interpreter supports;
 - The whole Perl/Tcl/Tk scripting framework;
 - A third-party gtags support.
-
-New
-----
-
-- File encoding detection (based on file(1));
-- UTF-16 support.
+- Old ``fcntl(2)`` locking.
