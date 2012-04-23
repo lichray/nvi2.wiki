@@ -47,3 +47,6 @@ Afterword
 ------------
 
 Ask me if you have any questions. I'm a BSD guy.
+
+:Author: Zhihao Yuan
+:Email: lichray@gmail.com
