@@ -1,8 +1,6 @@
 Patch for FreeBSD
 ====================
 
-Nvi2 is a multibyte fork of the nvi editor for BSD.
-
 Nvi2 is collecting test results and seeking code review in order to present in the FreeBSD base system. If you are interested, you can try to apply the following patch to your base system code tree:
 
 FreeBSD-10/9: https://github.com/downloads/lichray/nvi2/nvi2-freebsd-2012-04-22.diff.gz
@@ -20,6 +18,3 @@ Compile it with ``make WITH_ICONV=1`` (not for FreeBSD < 9) under usr.bin/vi
 You can try it with ``./nvi``, or use ``make install`` to replace the existing vi with this. If you are editing a file which is not UTF-8, UTF-16, or your locale, please ``:set fileencoding=XXX`` explicitly in the nvi editor. Nvi2 on FreeBSD-8 does not has such option; you can only edit files which match your locale.
 
 If you find any problem, any unsuitable/POSIX-incompatible behavior in nvi2, please creates an issue here. As Keith said, "This software is several years old and is the product of many folks' work". Your efforts make nvi2.
-
-:Author: Zhihao Yuan
-:Email: lichray@gmail.com
