@@ -6,7 +6,6 @@ New
 
 - Full-featured file name completion. (2.1.1)
 - Recover files with arbitrary file name. (2.1.0)
-- Internal sendmail function. (2.1.0)
 - Enhanced usability on BSDs. (2.0.3+)
 - Configurable wide ``matchchars``. (2.0.3+)
 - Multibyte message. (2.0.3)
