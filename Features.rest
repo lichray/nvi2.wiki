@@ -12,7 +12,7 @@ New
 - Unicode escape sequence. (2.0.3)
 - Wide-char-aware behaviors. (2.0.2)
 - File encoding detection. (2.0.1)
-- UTF-16 support. (2.0.1)
+- UTF-16 support. (2.0.1, removed in 2.1.2)
 
 Gained from nvi-1.81.6 (Sven Verdoolaege)
 ---------------------------------------
