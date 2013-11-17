@@ -4,6 +4,7 @@ Features
 New
 ----
 
+- POSIX NLS message catalog. (2.1.2)
 - Full-featured file name completion. (2.1.1)
 - Recover files with arbitrary file name. (2.1.0)
 - Enhanced usability on BSDs. (2.0.3+)
