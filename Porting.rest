@@ -35,7 +35,7 @@ Program
   Install ``build/nvi`` to ``/usr/bin/``, and point the symbol links, ``nex`` ``nview`` ``vi`` ``ex`` and ``view`` to it.
 
 Manpage
-  Install ``docs/man/vi.1`` to ``/usr/share/man/man1``, and point the symbol links ``nvi.1`` ``nex.1`` ``nview.1`` ``ex.1`` and ``view.1`` to it.
+  Install ``man/vi.1`` to ``/usr/share/man/man1``, and point the symbol links ``nvi.1`` ``nex.1`` ``nview.1`` ``ex.1`` and ``view.1`` to it.
 
 Catalog
   Install the files, dutch english french german polish ru_RU.KOI8-R spanish swedish uk_UA.KOI8-U zh_CN.GB2312, under the ``catalog/`` directory to ``/usr/share/vi/catalog/``, and create sufficient symbol links with the POSIX locale(1) names and point them to the corresponding catalog files. For example, en_US.ISO8859-1 -> english, zh_CN.GBK -> zh_CN.GB2312.
