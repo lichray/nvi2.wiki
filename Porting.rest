@@ -23,7 +23,7 @@ Building
 ---------
 
 Program
-  ``cd`` to the ``build/`` directory under the source tree, run ``cmake -i`` and confirm all of the options, include paths, libraries. Upon success, run ``make`` to build the ``nvi`` binary.
+  Run ``cmake -B build -DCMAKE_BUILD_TYPE=Release`` under the source tree, followed by ``ccmake build/`` to confirm all the options and libraries. Upon success, build the ``nvi`` binary with ``make -C build/``.
 
 Catalog
   ``cd`` to the ``catalog/`` directory under the source tree, run ``make``.
