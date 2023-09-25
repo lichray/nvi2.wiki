@@ -4,6 +4,7 @@ Features
 New
 ----
 
+- Display control characters in ``altnotation``. (2.2.1)
 - The ``expandtab`` option. (2.2.0)
 - Reformatted manpages using ``mdoc(7)``. (2.1.3)
 - POSIX NLS message catalog. (2.1.2)
@@ -21,7 +22,7 @@ Gained from nvi-1.81.6 (Sven Verdoolaege)
 
 - Multibyte encoding supports (``wchar_t`` + ``libiconv`` + ``libncursesw``);
 - ``fileencoding`` and ``inputencoding`` options;
-- Undocumented :vsplit command, which vertically splits the screen.
+- Undocumented ``:vsplit`` command, which vertically splits the screen.
 
 Dropped from nvi-1.79 (Keith Bostic)
 ------------------------------------
